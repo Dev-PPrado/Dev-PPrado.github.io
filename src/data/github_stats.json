@@ -1,13 +1,9 @@
 {
-  "coletado_em": "2026-12-21T18:34:14Z",
+  "coletado_em": "2026-12-28T19:42:30Z",
   "usuario": "Dev-PPrado",
   "repositorios": 8,
-  "total_commits": 109,
+  "total_commits": 110,
   "commits_por_mes": [
-    {
-      "mes": "2026-01",
-      "commits": 0
-    },
     {
       "mes": "2026-02",
       "commits": 0
@@ -50,7 +46,11 @@
     },
     {
       "mes": "2026-12",
-      "commits": 2
+      "commits": 3
+    },
+    {
+      "mes": "2027-01",
+      "commits": 0
     }
   ],
   "linguagens": [
